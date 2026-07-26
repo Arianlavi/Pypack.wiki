@@ -44,4 +44,4 @@ If your project imports both PyQt5 and PyQt6 (or PySide equivalents) anywhere in
 
 **Build fails with a PyInstaller error** read the log; PyInstaller's own error messages are usually specific about what went wrong (missing hook, missing binary, etc.).
 
-**`dist` looks empty or has old files** PyPack always writes to `<project>/dist`. If you're not seeing what you expect, check the log for whether the build actually succeeded — a failed build won't produce a new executable.
+**`dist` looks empty or has old files** PyPack always writes to `<project>/dist`. If you're not seeing what you expect, check the log for whether the build actually succeeded a failed build won't produce a new executable.
